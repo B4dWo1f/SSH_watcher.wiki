@@ -22,4 +22,4 @@ The attacks layer will look something like this:
 ![Example of the attacks layer](attacks.png)
 
 Which results in a final image like the following:
-![Final attacks image](attacks.png)
+![Final attacks image](final.png)
