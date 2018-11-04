@@ -3,4 +3,4 @@ The SSH watcher is a set of scripts that periodically scans the /var/log/auth.lo
 
 # How it does it
 The transparency of each attack is set based on the time elapsed, so old attacks will dim away while new attacks are plainly visible. For the first 2 hours the transparency is constant and set to its maximum value, after that, it decreases roughly as 1/t
-![](https://github.com/B4dWo1f/SSH_watcher/blob/master/transparency.png)
+![](transparency.png)
